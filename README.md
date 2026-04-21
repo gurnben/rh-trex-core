@@ -5,6 +5,13 @@
 
 The TRex Core Library provides reusable patterns and frameworks for building REST API microservices in Go. This library extracts the proven patterns from the TRex template project into a reusable package that can be imported by new microservices.
 
+## Quick Start
+
+```bash
+make build       # Build all packages
+make test        # Run all tests
+```
+
 ## Features
 
 - **Generic CRUD Services**: Type-safe CRUD operations using Go generics
